@@ -1,2 +1,1 @@
-# myfirstportfolio
-myfirstportfolio
+Hello! Welcome to my portfolio! This is going to be a multi-page website that will introduce the things about me as a student at Arizona State University, the projects I currently love to do, how I can be a perfect candidate to be hired, and my contact information. 
